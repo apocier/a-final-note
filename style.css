@@ -172,18 +172,22 @@ h2 {
   font-size: 1.12rem;
 }
 
-.photo-pause {
-  width: min(100% - 3rem, 420px);
-  margin: clamp(3rem, 8vw, 5.5rem) auto;
-  padding: 0.55rem;
-  border: 1px solid var(--line);
-  background: color-mix(in srgb, var(--page) 94%, white 6%);
+.photo-strip {
+  display: grid;
+  width: min(100% - 3rem, 520px);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.45rem;
+  margin: clamp(2.5rem, 7vw, 4.5rem) auto;
 }
 
-.photo-pause img {
+.photo-strip img {
   display: block;
   width: 100%;
-  height: auto;
+  aspect-ratio: 1;
+  border: 1px solid var(--line);
+  object-fit: cover;
+  opacity: 0.82;
+  filter: saturate(0.78);
 }
 
 .quiet-divider {
