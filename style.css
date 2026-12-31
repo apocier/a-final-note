@@ -172,6 +172,20 @@ h2 {
   font-size: 1.12rem;
 }
 
+.photo-pause {
+  width: min(100% - 3rem, 420px);
+  margin: clamp(3rem, 8vw, 5.5rem) auto;
+  padding: 0.55rem;
+  border: 1px solid var(--line);
+  background: color-mix(in srgb, var(--page) 94%, white 6%);
+}
+
+.photo-pause img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .quiet-divider {
   display: flex;
   justify-content: center;
